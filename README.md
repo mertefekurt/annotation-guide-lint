@@ -1,5 +1,7 @@
 # annotation-guide-lint
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check annotation-guide-lint`. This repository is archived.
+
 Check annotation guides for ambiguous labels and missing tie-break rules.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
